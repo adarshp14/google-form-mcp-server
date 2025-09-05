@@ -101,7 +101,7 @@ The Model Context Protocol (MCP) server acts as a crucial intermediary layer for
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/google-form-mcp-server.git
+git clone https://github.com/adarshp14/google-form-mcp-server.git
 cd google-form-mcp-server
 ```
 
